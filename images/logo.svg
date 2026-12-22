@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" role="img" aria-label="Ember &amp; Oak Bakehouse">
+  
+  <g transform="translate(8, 8)">
+    <path d="M20 2C11 10 6 19 6 28c0 7.73 6.27 14 14 14s14-6.27 14-14C34 19 29 10 20 2z" fill="#B5651D" />
+    <path d="M20 12c-4 5-6.5 10-6.5 15.5 0 3.59 2.91 6.5 6.5 6.5s6.5-2.91 6.5-6.5C26.5 22 24 17 20 12z" fill="#FAF6EF" opacity="0.92" />
+    <path d="M20 16v24" stroke="#B5651D" stroke-width="2" stroke-linecap="round" />
+    <path d="M20 23l-4-3.5M20 28l4-3.5M20 33l-3.5-3" stroke="#B5651D" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  
+  <text x="56" y="30" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="22" font-weight="700" fill="#2B1D14" letter-spacing="0.5">Ember &amp; Oak</text>
+  <text x="58" y="45" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="10" font-weight="600" fill="#B5651D" letter-spacing="3">BAKEHOUSE</text>
+</svg>

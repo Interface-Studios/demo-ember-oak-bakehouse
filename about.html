@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — Ember & Oak Bakehouse, Cape Town</title>
+  <meta name="description" content="Founded in 2009 by two friends on Bree Street, Ember & Oak Bakehouse is a family-run artisan bakery dedicated to wood-fired bread and honest ingredients.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Us — Ember & Oak Bakehouse">
+  <meta property="og:description" content="Meet the bakers and discover the story behind Cape Town's favourite wood-fired bakehouse.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_ZA">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B1D14'/%3E%3Cpath d='M32 10C21 20 15 30 15 40c0 9.39 7.61 17 17 17s17-7.61 17-17c0-10-6-20-17-30z' fill='%23B5651D'/%3E%3Cpath d='M32 22v28' stroke='%23FAF6EF' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Identical Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Ember & Oak Bakehouse Home">
+        <img src="images/logo.svg" alt="Ember & Oak Bakehouse logo" width="280" height="56">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Subpage Hero -->
+    <section class="hero hero-subpage">
+      <img
+        class="hero-bg"
+        src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=1600&q=80"
+        alt="Baker kneading dough by hand in the morning light"
+        width="1600"
+        height="900"
+        loading="eager"
+      >
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Our Heritage</span>
+        <h1>Baked with patience since 2009</h1>
+        <p>Two friends, one wood-fired oven, and a family-run love for honest bread in the heart of Cape Town.</p>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="section">
+      <div class="container">
+        <div class="split-layout reveal">
+          <div>
+            <span class="eyebrow">How It Began</span>
+            <h2>From a single hearth on Bree Street</h2>
+            <p>Ember & Oak Bakehouse opened its doors in 2009 when two lifelong friends pooled their savings to build a custom wood-fired oven behind a modest timber counter. Their goal was simple: bring back slow-fermented bread made with nothing more than stone-milled flour, filtered water, sea salt, and time.</p>
+            <p style="margin-top: 16px;">Today, the bakery remains proudly family run. While our ovens now bake more than forty varieties of loaves, pastries, and cakes every morning, the original sourdough starter from day one still anchors every boule that leaves our doors.</p>
+          </div>
+          <div class="split-image">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80"
+              alt="Cozy timber seating inside Ember & Oak Bakehouse"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Row -->
+    <section class="section section-sand">
+      <div class="container">
+        <div class="stats-row reveal">
+          <div class="stat-card">
+            <span class="stat-number">15+</span>
+            <p>years baking in Cape Town</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">40+</span>
+            <p>daily bakes from scratch</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">3</span>
+            <p>regional craft bakery awards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Promise -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">What We Stand For</span>
+          <h2>Our promise</h2>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">⏳</div>
+              <h3>Slow fermentation</h3>
+              <p>Every loaf rests for 24 to 36 hours to build rich flavour and a tender crumb naturally.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">🤝</div>
+              <h3>Local growers</h3>
+              <p>We buy stone-milled grain, butter, eggs, and seasonal fruit directly from Western Cape farms.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">✨</div>
+              <h3>No shortcuts</h3>
+              <p>Zero commercial improvers, artificial preservatives, or premixes ever touch our benches.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">♻️</div>
+              <h3>Thoughtful waste</h3>
+              <p>Day-old loaves are donated daily to local Cape Town community kitchens and shelters.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Bakers -->
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">The Team</span>
+          <h2>Meet the bakers</h2>
+          <p>The hands and early risers behind your morning loaf.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=900&q=80"
+              alt="Head baker smiling in the bakery"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Daniel Pretorius</h3>
+              <p class="eyebrow" style="margin-bottom: 8px;">Co-Founder & Head Baker</p>
+              <p>Daniel has tended our wood-fired oven since opening morning in 2009. He oversees our grain milling partnerships and wild-fermented sourdough programme.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=900&q=80"
+              alt="Pastry chef dusting flour onto laminated dough"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Lindiwe Mokoena</h3>
+              <p class="eyebrow" style="margin-bottom: 8px;">Head Pastry Chef</p>
+              <p>Lindiwe leads our butter lamination room and custom celebration cake kitchen. Her flaky almond croissants and classic milk tarts have a loyal citywide following.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80"
+              alt="Café manager portrait in warm lighting"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Samir Patel</h3>
+              <p class="eyebrow" style="margin-bottom: 8px;">Café Lead & Roaster Liaison</p>
+              <p>Samir calibrates every morning's espresso pull and welcomes regulars by name at the counter. He makes sure every cup pairs beautifully with our daily bakes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Identical Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo-wrap">
+            <img src="images/logo.svg" alt="Ember & Oak Bakehouse logo" width="280" height="56">
+          </a>
+          <p>Slow-baked bread, laminated pastries, and specialty coffee on Bree Street, Cape Town.</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Visit & Contact</h4>
+          <ul class="footer-links">
+            <li>12 Bree Street, Cape Town, 8001</li>
+            <li><a href="tel:0215550142">021 555 0142</a></li>
+            <li><a href="mailto:hello@emberandoak.example">hello@emberandoak.example</a></li>
+            <li>Mon-Fri 06:30-17:30, Sat 07:00-14:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Ember & Oak Bakehouse
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Oak Bakehouse — Artisan Bakery & Café in Cape Town</title>
+  <meta name="description" content="Slow-baked bread and honest ingredients in Cape Town. Artisan sourdough, pastries, coffee, and celebration cakes baked fresh every morning since 2009.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ember & Oak Bakehouse — Cape Town">
+  <meta property="og:description" content="Artisan bakery and café in the heart of Cape Town, baking fresh every morning since 2009.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_ZA">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B1D14'/%3E%3Cpath d='M32 10C21 20 15 30 15 40c0 9.39 7.61 17 17 17s17-7.61 17-17c0-10-6-20-17-30z' fill='%23B5651D'/%3E%3Cpath d='M32 22v28' stroke='%23FAF6EF' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- LocalBusiness JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Ember & Oak Bakehouse",
+    "telephone": "+27 21 555 0142",
+    "email": "hello@emberandoak.example",
+    "foundingDate": "2009",
+    "priceRange": "R22 - R1800",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Bree Street",
+      "addressLocality": "Cape Town",
+      "postalCode": "8001",
+      "addressCountry": "ZA"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "06:30",
+        "closes": "17:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "07:00",
+        "closes": "14:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Identical Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Ember & Oak Bakehouse Home">
+        <img src="images/logo.svg" alt="Ember & Oak Bakehouse logo" width="280" height="56">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img
+        class="hero-bg"
+        src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80"
+        alt="Crusty artisan sourdough loaves cooling on a wooden bakery counter"
+        width="1600"
+        height="1066"
+        loading="eager"
+      >
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">Cape Town • Est. 2009</span>
+        <h1>Slow-baked bread. Honest ingredients.</h1>
+        <p>Artisan bakery and café in the heart of Cape Town, baking fresh every morning since 2009.</p>
+        <div class="btn-group">
+          <a href="menu.html" class="btn btn-primary">View our menu</a>
+          <a href="contact.html" class="btn btn-outline-light">Visit us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlight Offer Strip -->
+    <div class="offer-strip" role="region" aria-label="Daily special offer">
+      <div class="container">
+        <strong>Special offer:</strong> buy any 2 loaves and get a free croissant.
+      </div>
+    </div>
+
+    <!-- Today's Favourites -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Fresh From The Hearth</span>
+          <h2>Today's Favourites</h2>
+          <p>Pulled from our stone deck ovens before sunrise while the crust still crackles.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&w=900&q=80"
+              alt="White Loaf fresh from the bakery"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>White Loaf</h3>
+              <p>Soft, airy crumb with a thin golden crust for everyday toast.</p>
+              <span class="card-price">R32</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=80"
+              alt="Seeded Brown Loaf topped with sunflower and sesame seeds"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Seeded Brown Loaf</h3>
+              <p>Wholegrain dough folded with toasted sunflower, flax, and sesame.</p>
+              <span class="card-price">R38</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80"
+              alt="Flaky Butter Croissant on parchment"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Butter Croissant</h3>
+              <p>Laminated over three days with cultured farm butter for crisp layers.</p>
+              <span class="card-price">R22</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <img
+              class="card-img"
+              src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=80"
+              alt="Warm Cinnamon Roll with light glaze"
+              width="900"
+              height="675"
+              loading="lazy"
+            >
+            <div class="card-body">
+              <h3>Cinnamon Roll</h3>
+              <p>Swirled with Ceylon cinnamon, brown sugar, and a delicate vanilla glaze.</p>
+              <span class="card-price">R28</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why People Love Us -->
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our Craft</span>
+          <h2>Why people love us</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card card-sand reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">🌾</div>
+              <h3>Stone-milled flour</h3>
+              <p>Slow-ground heritage grains preserve natural oils, aroma, and deep digestibility in every slice.</p>
+            </div>
+          </div>
+
+          <div class="card card-sand reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">🔥</div>
+              <h3>Baked before sunrise</h3>
+              <p>Our bakers light the ovens in the quiet hours so warm loaves and pastries greet early commuters.</p>
+            </div>
+          </div>
+
+          <div class="card card-sand reveal">
+            <div class="card-body">
+              <div class="icon-badge" aria-hidden="true">🌿</div>
+              <h3>Locally sourced</h3>
+              <p>We partner with Western Cape dairy farms, orchards, and roasters for honest seasonal flavour.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Teaser -->
+    <section class="section">
+      <div class="container">
+        <div class="split-layout reveal">
+          <div class="split-image">
+            <img
+              src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=1200&q=80"
+              alt="Baker shaping sourdough dough dusted with flour"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+          <div>
+            <span class="eyebrow">Since 2009</span>
+            <h2>Our story</h2>
+            <p>Started by two lifelong friends with a single wood-fired hearth on Bree Street, Ember & Oak Bakehouse has grown into a family-run neighbourhood table. We still measure time by fermentation rather than clocks.</p>
+            <div class="btn-group">
+              <a href="about.html" class="btn btn-outline">Read our story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Neighbourhood Voices</span>
+          <h2>Loved across Cape Town</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">"Their sourdough boule and flat white are the highlight of my Saturday mornings."</p>
+            <footer class="testimonial-author">— Hannah, Sea Point</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">"You can smell the butter croissants half a block away. Nothing else comes close."</p>
+            <footer class="testimonial-author">— Thabo, Gardens</footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">"We ordered a birthday cake for our studio launch and everyone asked where it was from."</p>
+            <footer class="testimonial-author">— Claire, Woodstock</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Celebration Cake CTA Band -->
+    <section class="cta-band">
+      <div class="container reveal">
+        <span class="eyebrow">Bespoke Baking</span>
+        <h2>Order a celebration cake</h2>
+        <p>From tiered wedding cakes to intimate family birthdays, every cake is baked to order with 48 hours notice.</p>
+        <a href="contact.html" class="btn btn-primary">Enquire with us</a>
+      </div>
+    </section>
+
+    <!-- Opening Hours Summary -->
+    <section class="hours-strip">
+      <div class="container hours-flex">
+        <div>
+          <strong>Opening Hours:</strong> Mon–Fri 06:30–17:30 • Sat 07:00–14:00 • Sun Closed
+        </div>
+        <div>
+          <strong>Call us:</strong> <a href="tel:0215550142">021 555 0142</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Identical Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo-wrap">
+            <img src="images/logo.svg" alt="Ember & Oak Bakehouse logo" width="280" height="56">
+          </a>
+          <p>Slow-baked bread, laminated pastries, and specialty coffee on Bree Street, Cape Town.</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Visit & Contact</h4>
+          <ul class="footer-links">
+            <li>12 Bree Street, Cape Town, 8001</li>
+            <li><a href="tel:0215550142">021 555 0142</a></li>
+            <li><a href="mailto:hello@emberandoak.example">hello@emberandoak.example</a></li>
+            <li>Mon-Fri 06:30-17:30, Sat 07:00-14:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Ember & Oak Bakehouse
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
